@@ -61,7 +61,7 @@ class ObrouEva:
       <b>SESSION:</b> 30-minute work sessions with a checklist<br/>
       <b>CAPTURE:</b> save a thought from any app<br/>
       <b>SORT:</b> file loose documents, with your approval<br/>
-      <b>CLIP:</b> searchable clipboard history
+      <b>CLIP:</b> clipboard history with multi-item drag-and-drop
     </td>
     <td width="40%" align="center">
       <img src="assets/macos-utilities.svg" alt="SESSION, CAPTURE, SORT and CLIP" /><br/>
