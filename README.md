@@ -23,6 +23,7 @@ class ObrouEva:
     building  = [
         "homelab: Proxmox · Linux · networking · hardening",
         "Python tools for security & automation",
+        "Native macOS utilities: SESSION · CAPTURE · SORT · CLIP",
     ]
 
     learning  = [
@@ -37,7 +38,7 @@ class ObrouEva:
 
 ---
 
-## `> featured_project`
+## `> featured_projects`
 
 <table>
   <tr>
@@ -51,6 +52,20 @@ class ObrouEva:
     <td width="40%" align="center">
       <img src="https://skillicons.dev/icons?i=linux,debian,bash&theme=dark" /><br/>
       <img src="https://img.shields.io/badge/Proxmox-0d1117?style=for-the-badge&logo=proxmox&logoColor=39ff6a" />
+    </td>
+  </tr>
+  <tr>
+    <td width="60%">
+      <h3><a href="https://github.com/ObrouEva/macos-utilities"><code>macos-utilities/</code></a></h3>
+      Four independent, <b>open-source</b> macOS applications, designed to reduce friction in everyday work.<br/><br/>
+      <b>SESSION:</b> 30-minute work sessions with a checklist<br/>
+      <b>CAPTURE:</b> save a thought from any app<br/>
+      <b>SORT:</b> file loose documents, with your approval<br/>
+      <b>CLIP:</b> searchable clipboard history
+    </td>
+    <td width="40%" align="center">
+      <img src="assets/macos-utilities.svg" alt="SESSION, CAPTURE, SORT and CLIP" /><br/>
+      <img src="https://img.shields.io/badge/MIT-0d1117?style=for-the-badge&logo=opensourceinitiative&logoColor=39ff6a" alt="MIT licence" />
     </td>
   </tr>
 </table>
@@ -89,7 +104,7 @@ class ObrouEva:
 ## `> activity`
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ObrouEva&theme=dark&hide_border=true&background=0d1117&stroke=39ff6a&currStreakNum=39ff6a&sideNums=39ff6a&sideLabels=8b949e&dates=8b949e&ring=39FF6A&fire=39FF6A&currStreakLabel=39FF6A" alt="streak" />
+  <img src="assets/activity.svg" alt="Contributions in the last year, current streak and longest streak" width="100%" />
 </p>
 
 ---
